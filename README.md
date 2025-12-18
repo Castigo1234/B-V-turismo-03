@@ -1,7 +1,79 @@
-# 🏖️ B&Vturismosite_01
+# ✈️ B&V Turismo Website
 
-Novo projeto de turismo iniciado do zero.
+Bem-vindo ao repositório oficial do site da **B&V Turismo**, uma agência de viagens focada em experiências personalizadas, preços justos e roteiros inesquecíveis, gerenciada por Barbara e Veronica.
 
-## 🚀 Status
-- Estrutura de arquivos limpa.
-- Pronto para receber novas referências e design.
+Este projeto visa criar uma presença digital elegante, moderna e altamente funcional para a marca.
+
+## 🚀 Tecnologias Utilizadas
+
+*   **HTML5** (Semântico)
+*   **CSS3** (Variáveis, Flexbox, Grid e Animações)
+*   **JavaScript** (Interações básicas)
+*   **FontAwesome** (Ícones)
+*   **Google Fonts** (Outfit & Playfair Display)
+
+---
+
+## 🎨 Identidade Visual & Design
+
+O site segue um estilo **"Corporate Premium"**, transmitindo confiança e sofisticação.
+
+### Paleta de Cores
+O design utiliza variáveis CSS (`:root`) para fácil manutenção:
+*   🍷 **Vinho Escuro** (`#68191C`): Fundo principal (Nav, Footer, Faixas).
+*   🔴 **Vermelho Terra** (`#C83C4C`): Botões primários e destaques.
+*   ✨ **Creme/Dourado** (`#FFE1C4`): Ícones, detalhes e hovers.
+*   🟡 **Amarelo Ouro** (`#FFD700`): Botões de conversão (VIP) e Coroa.
+
+### Tipografia
+*   **Títulos:** *Playfair Display* (Serifada, elegante).
+*   **Corpo:** *Outfit* (Sans-serif, moderna e legível).
+
+---
+
+## ✅ Funcionalidades Implementadas
+
+### 1. Estrutura e Navegação
+- [x] **NavBar Fixa:** Logo imponente, links de navegação e ícones sociais.
+- [x] **Footer "Sticky":** Rodapé que sempre fica ao final da página, com colunas de Endereço e Contato.
+- [x] **Responsividade:** Layout adaptável para Celulares e Tablets.
+
+### 2. Conteúdo Principal (Home)
+- [x] **Hero Section:** Banner principal com slogan *"Viver é a melhor viagem"* e botão CTA.
+- [x] **Diferenciais:** Seção de 3 colunas com ícones destacando "Atendimento com Alma", "Preço Justo" e "Roteiros Novos".
+- [x] **Sobre Nós:** Apresentação das fundadoras Barbara e Veronica com foto personalizada.
+
+### 3. Engajamento e Conversão
+- [x] **Mascote WhatsApp:** Botão flutuante personalizado com a "Arara Guia" (140px) no canto inferior direito.
+- [x] **Seção Grupo VIP:** Faixa de destaque "Full Width" colada ao rodapé, com botão pulsante levando ao grupo do WhatsApp.
+
+---
+
+## 📂 Estrutura de Pastas
+
+```
+B&Vturismosite_01/
+│
+├── index.html          # Página Principal
+├── README.md           # Documentação
+│
+└── assets/
+    ├── css/
+    │   └── style.css   # Estilos Globais
+    │
+    ├── img/
+    │   ├── geral/      # Imagens gerais (Mascote, Fundadoras)
+    │   ├── hero/       # Banners
+    │   └── destinos/   # Fotos de viagens
+    │
+    └── js/
+        └── script.js   # Scripts de comportamento
+```
+
+## 🔗 Repositório
+
+O projeto está versionado no GitHub:
+[https://github.com/Castigo1234/B-Vturismosite_01](https://github.com/Castigo1234/B-Vturismosite_01)
+
+---
+*Desenvolvido com 💜 por B&V Turismo*
