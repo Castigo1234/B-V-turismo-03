@@ -1,0 +1,443 @@
+/* === CSS DO PROJETO B&V TURISMO === */
+/* 
+   Este arquivo controla toda a aparência do site.
+   Organizado por seções: Variáveis, Reset, Header, Footer, etc.
+*/
+
+/* 1. VARIÁVEIS GLORAIS (:root)
+   Aqui definimos as cores e fontes usadas em todo o site.
+   Mude um valor aqui e ele muda no site inteiro!
+*/
+:root {
+  /* === PALETA DE CORES === */
+  --cor-creme: #FFE1C4;
+  /* Cor clara para detalhes e hover */
+  --cor-vermelho-terra: #C83C4C;
+  /* Cor primária vibrante (Botões) */
+  --cor-vinho: #9C162F;
+  /* Cor secundária */
+  --cor-vinho-escuro: #68191C;
+  /* Cor de fundo principal (Nav/Footer) */
+
+  /* === CONFUGURAÇÕES SEMÂNTICAS === */
+  --cor-fundo-escuro: var(--cor-vinho-escuro);
+  --cor-destaque: var(--cor-creme);
+  --cor-botao: var(--cor-vermelho-terra);
+
+  --cor-texto-claro: #FFFFFF;
+  --cor-texto-cinza: #E0E0E0;
+  /* Texto secundário no fundo escuro */
+
+  --fonte-corpo: 'Outfit', sans-serif;
+  --fonte-titulo: 'Playfair Display', serif;
+}
+
+/* 2. RESET BÁSICO 
+   Zera as margens padrão do navegador
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 3. CONFIGURAÇÃO GERAL DO CORPO (BODY) */
+body {
+  font-family: var(--fonte-corpo);
+  color: #333;
+  background-color: #f9f9f9;
+
+  /* TÉCNICA DO RODAPÉ FIXO (Sticky Footer):
+       O 'min-height: 100vh' força o site a ter no mínimo a altura da tela.
+       O 'display: flex' com 'column' permite empurrar o rodapé para baixo.
+    */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Classe utilitária para centralizar conteúdo e limitar largura */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 4. HEADER / NAVBAR (Topo do Site) */
+.header-principal {
+  background-color: var(--cor-fundo-escuro);
+  color: var(--cor-texto-claro);
+  padding: 35px 0;
+  /* Espaçamento interno para dar imponência */
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ESQUERDA: Links de Navegação */
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-transform: uppercase;
+  font-size: 1.1rem;
+  /* Tamanho do texto ajustado para destaque */
+  letter-spacing: 1px;
+  color: var(--cor-texto-claro);
+  position: relative;
+}
+
+.nav-links a:hover {
+  color: var(--cor-destaque);
+  /* Muda para cor CREME ao passar mouse */
+}
+
+/* Linha animada embaixo do link */
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -5px;
+  left: 0;
+  background-color: var(--cor-destaque);
+  transition: width 0.3s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* CENTRO: Logo da Empresa */
+.logo {
+  font-family: var(--fonte-titulo);
+  font-size: 2.4rem;
+  /* Tamanho grande e imponente */
+  font-weight: 700;
+  color: var(--cor-texto-claro);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* DIREITA: Ícones Sociais */
+.social-links {
+  display: flex;
+  gap: 20px;
+}
+
+.social-links a {
+  font-size: 1.5rem;
+  /* Ícones grandes */
+  color: var(--cor-texto-claro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  /* Círculo envolta do ícone */
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s;
+}
+
+.social-links a:hover {
+  /* Efeito de preenchimento ao passar o mouse */
+  background-color: var(--cor-destaque);
+  border-color: var(--cor-destaque);
+  color: var(--cor-fundo-escuro);
+}
+
+/* 5. FOOTER (Rodapé) */
+.footer-principal {
+  background-color: var(--cor-fundo-escuro);
+  color: var(--cor-texto-claro);
+  padding: 30px 0 15px;
+  /* Compacto: topo 30px, fundo 15px */
+
+  /* Importante para a técnica do Rodapé Fixo */
+  margin-top: auto;
+}
+
+.footer-grid {
+  display: grid;
+  /* Grid responsivo: colunas se ajustam automaticamente */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+
+.footer-col h3 {
+  font-family: var(--fonte-titulo);
+  color: var(--cor-texto-claro);
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.footer-col p {
+  color: var(--cor-texto-cinza);
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* 6. BOTÃO FLUTUANTE (WhatsApp) */
+/* === BOTÃO FLUTUANTE MASCOTE === */
+.btn-whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 140px;
+  /* Aumentado para destaque total */
+  height: 140px;
+  z-index: 1000;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  /* Efeito pulo */
+
+  /* Centralizando a imagem caso precise */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Removemos o fundo verde sólido para deixar só o mascote */
+  background-color: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.btn-whatsapp-float img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.3));
+  /* Sombra no contorno do desenho */
+}
+
+.btn-whatsapp-float:hover {
+  transform: scale(1.15) rotate(-5deg);
+  /* Movimento divertido ao passar o mouse */
+  background-color: transparent;
+  /* Garante que não fique verde no hover */
+}
+
+/* 7. RESPONSIVIDADE (Celulares e Tablets) */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    /* Empilha os itens da navbar */
+    gap: 20px;
+  }
+
+  .social-links {
+    margin-top: 10px;
+  }
+}
+
+/* =========================================
+   ESTILOS DAS NOVAS SEÇÕES (Conteúdo Principal)
+   ========================================= */
+
+/* --- TÍTULOS DE SEÇÃO PADRÃO --- */
+.section-title {
+  font-family: var(--fonte-titulo);
+  font-size: 2.2rem;
+  color: var(--cor-vinho-escuro);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Modificador para alinhar à esquerda */
+.section-title.text-left {
+  text-align: left;
+}
+
+/* --- 1. HERO SECTION (Capa) --- */
+.hero {
+  background-color: var(--cor-vinho-escuro);
+  /* Fundo sólido elegante */
+  /* Se quiser imagem de fundo depois:
+       background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../img/hero/hero-bg.jpg');
+       background-size: cover;
+    */
+  color: var(--cor-texto-claro);
+  padding: 100px 0;
+  text-align: center;
+
+  /* Centralização Vertical se aumentarmos a altura */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-subtitle {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.9rem;
+  color: var(--cor-creme);
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  font-family: var(--fonte-titulo);
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.hero-text {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  /* Margem auto centraliza o bloco */
+  color: #ddd;
+}
+
+.btn-cta {
+  display: inline-block;
+  background-color: var(--cor-botao);
+  color: white;
+  padding: 15px 40px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.btn-cta:hover {
+  background-color: var(--cor-creme);
+  color: var(--cor-vinho-escuro);
+  transform: translateY(-3px);
+  /* Efeito sutil de levantar */
+}
+
+/* --- 2. SEÇÃO DIFERENCIAIS --- */
+.diferenciais {
+  padding: 80px 0;
+  background-color: white;
+}
+
+.grid-diferenciais {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.card-diferencial {
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid #eee;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-diferencial:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border-color: var(--cor-creme);
+}
+
+.icon-diferencial {
+  font-size: 3rem;
+  color: var(--cor-creme);
+  /* Cor Dourada/Creme para o ícone */
+  margin-bottom: 20px;
+}
+
+.card-diferencial h3 {
+  font-family: var(--fonte-titulo);
+  color: var(--cor-vinho);
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.card-diferencial p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* --- 3. SEÇÃO SOBRE NÓS --- */
+.sobre-nos {
+  padding: 80px 0;
+  background-color: #FFF5EC;
+  /* Fundo levemente creme/rosado bem suave */
+}
+
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  /* Duas colunas iguais */
+  gap: 50px;
+  align-items: center;
+}
+
+/* Área da Imagem */
+.sobre-img {
+  width: 100%;
+  min-height: 400px;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Placeholder cinza até ter a foto real */
+.img-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  background-color: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Área de Texto */
+.sobre-texto p {
+  margin-bottom: 20px;
+  color: #555;
+  line-height: 1.8;
+}
+
+.sobre-texto .highlight-text {
+  font-family: var(--fonte-titulo);
+  font-size: 1.4rem;
+  color: var(--cor-vermelho-terra);
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Responsividade para novas seções */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .sobre-grid {
+    grid-template-columns: 1fr;
+    /* Empilha foto e texto no mobile */
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+}
