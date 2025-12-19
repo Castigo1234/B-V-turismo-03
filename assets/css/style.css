@@ -535,3 +535,117 @@ ul {
     box-shadow: 0 0 0 0 rgba(255, 215, 0, 0);
   }
 }
+
+/* =========================================
+   SEÇÃO VIAGENS DISPONÍVEIS (Cards de Produtos)
+   ========================================= */
+.viagens-disponiveis {
+  padding: 60px 0;
+  background-color: #f4f4f4;
+  /* Cinza bem claro para destacar os cards brancos */
+}
+
+.cards-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  /* Garante que os cards desçam para a próxima linha no mobile */
+}
+
+.card-viagem {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  /* Sombra suave para profundidade */
+  width: 100%;
+  max-width: 350px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  /* Garante que o botão fique no final */
+}
+
+.card-viagem:hover {
+  transform: translateY(-5px);
+  /* Leve subida ao passar o mouse */
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Área da Imagem do Card */
+.card-viagem .card-img {
+  height: 200px;
+  background-color: #ddd;
+  position: relative;
+}
+
+.card-viagem .card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Conteúdo do Card */
+.card-viagem .card-content {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  /* Ocupa o espaço restante */
+}
+
+.card-viagem h3 {
+  color: var(--cor-vinho);
+  /* Usando a cor da marca */
+  font-family: var(--fonte-titulo);
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.card-details {
+  margin-bottom: 25px;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.card-details p {
+  margin-bottom: 8px;
+  display: flex;
+  /* Alinha o ícone com o texto */
+  align-items: center;
+}
+
+.card-details i {
+  color: var(--cor-vermelho-terra);
+  width: 25px;
+  /* Largura fixa para alinhar os textos */
+  text-align: center;
+  margin-right: 5px;
+}
+
+/* Botão "Reservar Agora" */
+.btn-cta-card {
+  display: block;
+  width: 100%;
+  padding: 12px 0;
+  text-align: center;
+  background-color: #28a745;
+  /* Verde Sucesso/Reserva */
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  transition: background-color 0.3s, transform 0.2s;
+  margin-top: auto;
+  /* Empurra o botão para o fundo do card */
+}
+
+.btn-cta-card:hover {
+  background-color: #218838;
+  text-decoration: none;
+  color: white;
+  transform: scale(1.02);
+}

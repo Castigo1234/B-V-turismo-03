@@ -43,7 +43,12 @@ O design utiliza variáveis CSS (`:root`) para fácil manutenção:
 - [x] **Diferenciais:** Seção de 3 colunas com ícones destacando "Atendimento com Alma", "Preço Justo" e "Roteiros Novos".
 - [x] **Sobre Nós:** Apresentação das fundadoras Barbara e Veronica com foto personalizada.
 
-### 3. Engajamento e Conversão
+### 3. Reservas e Produtos (NOVO)
+- [x] **Cards de Viagens:** Nova apresentação visual moderna para os produtos (substituindo o antigo Iframe).
+- [x] **Integração Google Forms:** Botão "Reservar Agora" nos cards leva diretamente ao formulário de pré-reserva.
+- [x] **Imagens Reais:** Uso de imagens de alta qualidade (Paraty) hospedadas estavelmente.
+
+### 4. Engajamento e Conversão
 - [x] **Mascote WhatsApp:** Botão flutuante personalizado com a "Arara Guia" (140px) no canto inferior direito.
 - [x] **Seção Grupo VIP:** Faixa de destaque "Full Width" colada ao rodapé, com botão pulsante levando ao grupo do WhatsApp.
 
