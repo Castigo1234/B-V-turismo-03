@@ -181,10 +181,24 @@ ul {
 }
 
 .footer-col h3 {
-  font-family: var(--fonte-titulo);
+  font-family: var(--fonte-corpo);
+  /* Mudado para Outfit (igual Formas de Pagamento) */
+  text-transform: uppercase;
+  /* Caixa alta */
+  letter-spacing: 1px;
+  /* Espaçamento entre letras */
+  font-weight: 700;
+  /* Negrito */
   color: var(--cor-texto-claro);
-  margin-bottom: 20px;
-  font-size: 1.2rem;
+  margin-bottom: 15px;
+  /* Reduzido de 20px */
+  font-size: 1.1rem;
+  /* Reduzido de 1.2rem */
+
+  /* Linha decorativa (Igual formas de pagamento) */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 4px;
+  display: inline-block;
 }
 
 .footer-col p {
@@ -192,6 +206,116 @@ ul {
   margin-bottom: 10px;
   font-size: 0.95rem;
   line-height: 1.6;
+}
+
+/* Certificação Cadastur */
+.footer-certificacao {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.footer-certificacao img {
+  max-width: 100%;
+  width: 220px;
+  height: auto;
+}
+
+/* === ICONES E CORES DOS DADOS DA EMPRESA (Footer) === */
+.footer-list-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  /* Reduzido de 12px */
+  margin-bottom: 15px;
+  /* Reduzido de 25px */
+}
+
+.footer-list-icons li {
+  display: flex;
+  align-items: center;
+  /* Alinha ícone e texto verticalmente */
+  gap: 8px;
+  /* Reduzido de 12px */
+  color: var(--cor-texto-cinza);
+  font-size: 0.85rem;
+  /* Reduzido de 0.95rem */
+}
+
+.footer-list-icons i {
+  font-size: 1rem;
+  /* Reduzido de 1.2rem */
+  width: 20px;
+  /* Largura fixa para alinhar a lista perfeitamente */
+  text-align: center;
+}
+
+/* Subtítulo pequeno para pagamentos */
+.footer-subtitulo {
+  font-family: var(--fonte-corpo);
+  /* Fonte simples, não a serifada do título principal */
+  color: var(--cor-texto-claro);
+  font-size: 0.9rem;
+  /* Reduzido de 1rem */
+  font-weight: 700;
+  margin-bottom: 10px;
+  /* Reduzido de 15px */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 4px;
+  display: inline-block;
+}
+
+/* Cores de Destaque (Vibrantes para fundo escuro) */
+.destaque-amarelo {
+  color: #FFD700;
+}
+
+/* Amarelo Ouro */
+.destaque-verde {
+  color: #69F0AE;
+}
+
+/* Verde Neon Suave */
+.destaque-azul {
+  color: #40C4FF;
+}
+
+/* Azul Celeste */
+.destaque-roxo {
+  color: #EA80FC;
+}
+
+/* Roxo Nubank (Opcional, mas fica estiloso) */
+
+/* === NOVO LAYOUT RODAPÉ DUPLO === */
+/* Faz a Coluna 1 do Footer ocupar o espaço de 2 colunas normais */
+.footer-col-dupla {
+  grid-column: span 2;
+  /* Ocupa 2 espaços no grid pai */
+  display: flex;
+  gap: 20px;
+  /* Reduzido de 40px */
+  /* Espaço entre Dados e Pagamento */
+  justify-content: space-between;
+}
+
+.footer-dados-empresa,
+.footer-pagamento {
+  flex: 1;
+  /* Divide o espaço igualmente */
+}
+
+/* Responsividade do Footer Duplo */
+@media (max-width: 900px) {
+  .footer-col-dupla {
+    grid-column: span 1;
+    /* Volta a ocupar 1 espaço */
+    flex-direction: column;
+    /* Empilha um em cima do outro */
+    gap: 20px;
+  }
 }
 
 /* 6. BOTÃO FLUTUANTE (WhatsApp) */
@@ -389,7 +513,7 @@ ul {
 
 /* Área da Imagem */
 .sobre-img {
-  width: 100%;
+  width: 60%;
   min-height: 400px;
   border-radius: 10px;
   overflow: hidden;

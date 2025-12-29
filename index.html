@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>B&V Turismo Site 01</title>
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.png" type="image/png">
 
     <!-- FONTS & ICONS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,7 +29,7 @@
             <!-- 1. Links de Navegação -->
             <nav class="nav-links">
                 <a href="#">Início</a>
-                <a href="#">Viagens</a>
+                <a href="#viagens">Viagens</a>
             </nav>
 
             <!-- 2. Logo Central (Texto por enquanto) -->
@@ -60,7 +62,7 @@
                     Somos B&V Turismo, e estamos prontas para organizar sua próxima experiência inesquecível.
                     Explore nossos destinos, saia da rotina e aproveite a vida!
                 </p>
-                <a href="#" class="btn-cta">Ver Destinos</a>
+                <a href="#viagens" class="btn-cta">Ver Destinos</a>
             </div>
         </section>
 
@@ -137,33 +139,49 @@
     </main>
 
     <!-- SEÇÃO 6: VIAGENS DISPONÍVEIS (Cards de Produtos) -->
-    <section class="viagens-disponiveis">
+    <section class="viagens-disponiveis" id="viagens">
         <div class="container">
             <h2 class="section-title">Próximas Viagens</h2>
 
             <div class="cards-grid">
 
-                <!-- Card Paraty -->
+                <!-- Card Guaratuba -->
                 <div class="card-viagem">
-
                     <!-- Imagem -->
                     <div class="card-img">
-                        <!-- Foto Real de Paraty (Link fornecido) -->
                         <img src="https://t4.ftcdn.net/jpg/02/73/38/07/360_F_273380767_mHBSYq8jKzICGIeK5lTW0o9me5KdqycT.jpg"
                             alt="Centro Histórico de Paraty">
                     </div>
-
                     <!-- Conteúdo -->
                     <div class="card-content">
-                        <h3>Bate e Volta - Paraty</h3>
-
+                        <h3>Bate e Volta - Guaratuba</h3>
                         <div class="card-details">
                             <p><i class="fa-regular fa-calendar"></i> <strong>Data:</strong> Em breve</p>
                             <p><i class="fa-solid fa-bus"></i> <strong>Incluso:</strong> Transporte + Guia</p>
                         </div>
-
                         <!-- Botão CTA -->
                         <a href="https://docs.google.com/forms/d/e/1FAIpQLScZxqv6S-nd4bcj36VCKNR7czuLfARcZZuWnpbruQRUeiEY6A/viewform"
+                            target="_blank" class="btn-cta-card">
+                            RESERVAR AGORA
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card Paraty (Novo) -->
+                <div class="card-viagem">
+                    <!-- Imagem -->
+                    <div class="card-img">
+                        <img src="assets/img/destinos/paraty-01.jpg" alt="Praia em Paraty">
+                    </div>
+                    <!-- Conteúdo -->
+                    <div class="card-content">
+                        <h3>Bate e Volta - Paraty</h3>
+                        <div class="card-details">
+                            <p><i class="fa-regular fa-calendar"></i> <strong>Data:</strong> Em breve</p>
+                            <p><i class="fa-solid fa-bus"></i> <strong>Incluso:</strong> Transporte + Guia</p>
+                        </div>
+                        <!-- Botão CTA -->
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdFS2CQhrGSwoPer_Zb09TPF6VzD-_Rk8y8OIy0fdeMNoeYWQ/viewform"
                             target="_blank" class="btn-cta-card">
                             RESERVAR AGORA
                         </a>
@@ -178,18 +196,63 @@
     <footer class="footer-principal">
         <div class="container footer-grid">
 
-            <!-- Coluna 1: Endereço -->
-            <div class="footer-col">
-                <h3>Endereço</h3>
-                <p>Av. Exemplo de Rua, 123</p>
-                <p>Cidade - Estado</p>
+            <!-- Coluna 2: Certificação -->
+            <div class="footer-col footer-certificacao">
+                <img src="assets/img/geral/cadastur.png" alt="Cadastur">
+            </div>
+
+            <!-- Coluna 1: Dados da Empresa & Pagamento (Lado a Lado) -->
+            <div class="footer-col footer-col-dupla">
+
+                <!-- Lado Esquerdo: Dados -->
+                <div class="footer-dados-empresa">
+                    <h3>Dados B&V Turismo</h3>
+                    <ul class="footer-list-icons">
+                        <li>
+                            <i class="fa-regular fa-id-card destaque-amarelo"></i>
+                            <span><strong>CNPJ:</strong> 59.703.809/0001-22</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-certificate destaque-verde"></i>
+                            <span>Credenciada pelo <strong>Ministério do Turismo</strong></span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-laptop destaque-azul"></i>
+                            <span>Agência 100% Digital</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Lado Direito: Pagamento -->
+                <div class="footer-pagamento">
+                    <h3 class="footer-subtitulo">Formas de Pagamento</h3>
+                    <ul class="footer-list-icons">
+                        <li>
+                            <i class="fa-brands fa-pix destaque-verde"></i>
+                            <span>Pix</span>
+                        </li>
+                        <li>
+                            <i class="fa-regular fa-credit-card destaque-amarelo"></i>
+                            <span>Cartão de Crédito em até 10x</span>
+                        </li>
+                    </ul>
+                </div>
+
             </div>
 
             <!-- Coluna 2: Contato -->
             <div class="footer-col">
                 <h3>Contato</h3>
-                <p>+55 (19) 98766-2354</p>
-                <p>contato@bvturismo.com.br</p>
+                <ul class="footer-list-icons">
+                    <li>
+                        <i class="fa-brands fa-whatsapp destaque-verde"></i>
+                        <span>+55 (19) 98766-2354</span>
+                    </li>
+                    <li>
+                        <i class="fa-regular fa-envelope destaque-amarelo"></i>
+                        <span>contato@bvturismo.com.br</span>
+                    </li>
+                </ul>
             </div>
 
 
