@@ -4,99 +4,119 @@
    Organizado por seções: Variáveis, Reset, Header, Footer, etc.
 */
 
-/* 1. VARIÁVEIS GLORAIS (:root)
-   Aqui definimos as cores e fontes usadas em todo o site.
-   Mude um valor aqui e ele muda no site inteiro!
+/* === 1. VARIÁVEIS GLOBAIS (:root) ===
+   O :root funciona como um "local central" para guardar cores e fontes.
+   Vantagem: Se você mudar a cor aqui, ela muda no site inteiro automaticamente!
 */
 :root {
-  /* === PALETA DE CORES === */
+  /* --- PALETA DE CORES DA MARCA --- */
   --cor-creme: #FFE1C4;
-  /* Cor clara para detalhes e hover */
+  /* Detalhes suaves, ícones e hover */
   --cor-vermelho-terra: #C83C4C;
-  /* Cor primária vibrante (Botões) */
+  /* Botões de ação (CTA) */
   --cor-vinho: #9C162F;
-  /* Cor secundária */
+  /* Cor secundária, títulos */
   --cor-vinho-escuro: #68191C;
-  /* Cor de fundo principal (Nav/Footer) */
+  /* Fundo predominante (Header/Footer) */
 
-  /* === CONFUGURAÇÕES SEMÂNTICAS === */
+  /* --- DEFINIÇÕES SEMÂNTICAS (Apelidos para facilitar o uso) --- */
   --cor-fundo-escuro: var(--cor-vinho-escuro);
   --cor-destaque: var(--cor-creme);
   --cor-botao: var(--cor-vermelho-terra);
 
   --cor-texto-claro: #FFFFFF;
+  /* Texto sobre fundo escuro */
   --cor-texto-cinza: #E0E0E0;
-  /* Texto secundário no fundo escuro */
+  /* Texto secundário (menos destaque) */
 
+  /* --- FONTES (Tipografia) --- */
   --fonte-corpo: 'Outfit', sans-serif;
+  /* Moderna, para textos longos */
   --fonte-titulo: 'Playfair Display', serif;
+  /* Elegante, para títulos */
 }
 
-/* 2. RESET BÁSICO 
-   Zera as margens padrão do navegador
+/* === 2. RESET BÁSICO (Zerar Padrões) ===
+   Todo navegador vem com margens padrão. Aqui nós zeramos tudo
+   para ter controle total do design.
 */
 * {
   margin: 0;
   padding: 0;
+  /* box-sizing: border-box garante que o tamanho do elemento (width)
+     já inclua a borda e o padding, evitando quebras de layout. */
   box-sizing: border-box;
 }
 
-/* 3. CONFIGURAÇÃO GERAL DO CORPO (BODY) */
+/* === 3. CONFIGURAÇÃO GERAL DO CORPO (BODY) === */
 body {
   font-family: var(--fonte-corpo);
   color: #333;
   background-color: #f9f9f9;
 
   /* TÉCNICA DO RODAPÉ FIXO (Sticky Footer):
-       O 'min-height: 100vh' força o site a ter no mínimo a altura da tela.
-       O 'display: flex' com 'column' permite empurrar o rodapé para baixo.
-    */
+     1. 'min-height: 100vh' força o site a ter SEMPRE no mínimo a altura da tela.
+     2. 'display: flex' e 'column' organizam o site de cima para baixo.
+     Isso evita que o rodapé suba se a página tiver pouco conteúdo.
+  */
   min-height: 100vh;
   display: flex;
   flex-direction: column;
 }
 
+/* Links sem sublinhado padrão */
 a {
   text-decoration: none;
   color: inherit;
   transition: all 0.3s;
+  /* Suaviza mudanças de cor */
 }
 
 ul {
   list-style: none;
+  /* Remove bolinhas de listas */
 }
 
-/* Classe utilitária para centralizar conteúdo e limitar largura */
+/* === CLASSE UTILITÁRIA: CONTAINER ===
+   Serve para limitar a largura do conteúdo e centralizá-lo na tela.
+   Impede que o site fique "esticadão" em monitores muito grandes.
+*/
 .container {
   max-width: 1200px;
   margin: 0 auto;
+  /* Centraliza horizontalmente */
   padding: 0 20px;
+  /* Margem de segurança nas laterais (para mobile) */
 }
 
-/* 4. HEADER / NAVBAR (Topo do Site) */
+/* === 4. HEADER / NAVBAR (Topo do Site) === */
 .header-principal {
   background-color: var(--cor-fundo-escuro);
   color: var(--cor-texto-claro);
   padding: 35px 0;
-  /* Espaçamento interno para dar imponência */
+  /* Altura confortável para o topo */
+  /* Nota: Aqui o cabeçalho segue o fluxo normal da página (não é fixo) */
 }
 
 .nav-container {
   display: flex;
+  /* Alinha Logo, Links e Ícones na mesma linha */
   align-items: center;
+  /* Centraliza verticalmente */
   justify-content: space-between;
+  /* Empurra cada grupo para uma ponta */
 }
 
 /* ESQUERDA: Links de Navegação */
 .nav-links {
   display: flex;
   gap: 30px;
+  /* Espaço entre os links 'Início' e 'Viagens' */
 }
 
 .nav-links a {
   text-transform: uppercase;
   font-size: 1.1rem;
-  /* Tamanho do texto ajustado para destaque */
   letter-spacing: 1px;
   color: var(--cor-texto-claro);
   position: relative;
@@ -373,9 +393,12 @@ ul {
    ESTILOS DAS NOVAS SEÇÕES (Conteúdo Principal)
    ========================================= */
 
-/* --- TÍTULOS DE SEÇÃO PADRÃO --- */
+/* --- TÍTULOS DE SEÇÃO PADRÃO --- 
+   Estilo usado em todo o site para consistência visual.
+*/
 .section-title {
   font-family: var(--fonte-titulo);
+  /* Playfair Display elegante */
   font-size: 2.2rem;
   color: var(--cor-vinho-escuro);
   text-align: center;
@@ -387,22 +410,25 @@ ul {
   text-align: left;
 }
 
-/* --- 1. HERO SECTION (Capa) --- */
+/* --- 1. HERO SECTION (Capa) --- 
+   A primeira impressão do site. 
+   Usa Flexbox para centralizar tudo perfeitamente na tela.
+*/
 .hero {
   background-color: var(--cor-vinho-escuro);
-  /* Fundo sólido elegante */
-  /* Se quiser imagem de fundo depois:
-       background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../img/hero/hero-bg.jpg');
-       background-size: cover;
-    */
+  /* Dica: Use 'background-image' aqui se quiser uma foto de fundo no futuro */
+
   color: var(--cor-texto-claro);
   padding: 100px 0;
+  /* Altura interna */
   text-align: center;
 
-  /* Centralização Vertical se aumentarmos a altura */
+  /* Centralização Total (Vertical e Horizontal) usando Flexbox */
   display: flex;
   align-items: center;
+  /* Centraliza na coluna vertical */
   justify-content: center;
+  /* Centraliza na linha horizontal */
 }
 
 .hero-subtitle {

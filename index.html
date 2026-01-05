@@ -1,29 +1,38 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+<!-- 
+  O 'lang="pt-BR"' ajuda o Google e leitores de tela a saberem que o site é brasileiro.
+-->
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Meta Viewport: Indispensável para o site funcionar bem no celular -->
+
     <title>B&V Turismo Site 01</title>
-    <!-- Favicon -->
+    <!-- Favicon: O ícone que aparece na aba do navegador -->
     <link rel="icon" href="favicon.png" type="image/png">
 
-    <!-- FONTS & ICONS -->
+    <!-- === IMPORTAÇÃO DE FONTES & ÍCONES === -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap"
         rel="stylesheet">
-    <!-- FontAwesome para ícones (Insta, Whats, etc) -->
+
+    <!-- FontAwesome: Biblioteca de ícones (Instagram, WhatsApp, etc) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <!-- CSS LOCAL -->
+    <!-- CSS LOCAL: Onde ficam nossos estilos personalizados -->
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
 
-    <!-- === HEADER / NAVBAR === -->
+    <!-- === HEADER / NAVBAR === 
+         A barra de navegação principal.
+         Usa a tag semântica <header> para indicar que é o topo da página.
+    -->
     <header class="header-principal">
         <div class="container nav-container">
             <!-- 1. Links de Navegação -->
@@ -32,13 +41,14 @@
                 <a href="#viagens">Viagens</a>
             </nav>
 
-            <!-- 2. Logo Central (Texto por enquanto) -->
+            <!-- 2. Logo Central -->
             <div class="logo">
                 B&V Turismo
             </div>
 
             <!-- 3. Ícones Sociais -->
             <div class="social-links">
+                <!-- 'target="_blank"' abre o link em nova aba -->
                 <a href="https://www.instagram.com/bev_turismo" target="_blank" title="Instagram">
                     <i class="fa-brands fa-instagram"></i>
                 </a>
@@ -182,6 +192,28 @@
                         </div>
                         <!-- Botão CTA -->
                         <a href="https://docs.google.com/forms/d/e/1FAIpQLSdFS2CQhrGSwoPer_Zb09TPF6VzD-_Rk8y8OIy0fdeMNoeYWQ/viewform"
+                            target="_blank" class="btn-cta-card">
+                            RESERVAR AGORA
+                        </a>
+                    </div>
+                </div>
+
+
+                <!-- Card Campos do Jordão (Novo) -->
+                <div class="card-viagem">
+                    <!-- Imagem -->
+                    <div class="card-img">
+                        <img src="assets/img/destinos/campos-do-jordao.jpg" alt="Charme em Campos do Jordão">
+                    </div>
+                    <!-- Conteúdo -->
+                    <div class="card-content">
+                        <h3> Bate e Volta - Campos do Jordão</h3>
+                        <div class="card-details">
+                            <p><i class="fa-regular fa-calendar"></i> <strong>Data:</strong> Em breve</p>
+                            <p><i class="fa-solid fa-snowflake"></i> <strong>Incluso:</strong> City Tour + Guia</p>
+                        </div>
+                        <!-- Botão CTA -->
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScZxqv6S-nd4bcj36VCKNR7czuLfARcZZuWnpbruQRUeiEY6A/viewform"
                             target="_blank" class="btn-cta-card">
                             RESERVAR AGORA
                         </a>

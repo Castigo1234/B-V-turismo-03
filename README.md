@@ -45,12 +45,18 @@ O design utiliza variáveis CSS (`:root`) para fácil manutenção:
 
 ### 3. Reservas e Produtos (NOVO)
 - [x] **Cards de Viagens:** Nova apresentação visual moderna para os produtos (substituindo o antigo Iframe).
+- [x] **Mini Carrossel:** Card de destaque interativo no grid de viagens, exibindo prévias de destinos.
 - [x] **Integração Google Forms:** Botão "Reservar Agora" nos cards leva diretamente ao formulário de pré-reserva.
-- [x] **Imagens Reais:** Uso de imagens de alta qualidade (Paraty) hospedadas estavelmente.
+- [x] **Imagens Reais:** Uso de imagens de alta qualidade (Paraty, Guaratuba) hospedadas localmente.
 
 ### 4. Engajamento e Conversão
+- [x] **Galeria de Momentos:** Seção estilo mosaico (Grid Layout) com fotos de experiências reais e efeitos de hover.
 - [x] **Mascote WhatsApp:** Botão flutuante personalizado com a "Arara Guia" (140px) no canto inferior direito.
 - [x] **Seção Grupo VIP:** Faixa de destaque "Full Width" colada ao rodapé, com botão pulsante levando ao grupo do WhatsApp.
+
+### 5. Rodapé (Footer)
+- [x] **Layout Otimizado:** Certificações (Cadastur) à direita, Dados da Empresa e Pagamentos organizados à esquerda.
+- [x] **Design Clean:** Espaçamento aumentado para melhor leitura e hierarquia visual clara.
 
 ---
 
