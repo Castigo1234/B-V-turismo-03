@@ -170,10 +170,9 @@
                             <p><i class="fa-solid fa-bus"></i> <strong>Incluso:</strong> Transporte + Guia</p>
                         </div>
                         <!-- Botão CTA -->
-                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScZxqv6S-nd4bcj36VCKNR7czuLfARcZZuWnpbruQRUeiEY6A/viewform"
-                            target="_blank" class="btn-cta-card">
-                            RESERVAR AGORA
-                        </a>
+                        <button onclick="abrirModal('guaratuba')" class="btn-cta-card">
+                            VER DETALHES
+                        </button>
                     </div>
                 </div>
 
@@ -191,10 +190,9 @@
                             <p><i class="fa-solid fa-bus"></i> <strong>Incluso:</strong> Transporte + Guia</p>
                         </div>
                         <!-- Botão CTA -->
-                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdFS2CQhrGSwoPer_Zb09TPF6VzD-_Rk8y8OIy0fdeMNoeYWQ/viewform"
-                            target="_blank" class="btn-cta-card">
-                            RESERVAR AGORA
-                        </a>
+                        <button onclick="abrirModal('paraty')" class="btn-cta-card">
+                            VER DETALHES
+                        </button>
                     </div>
                 </div>
 
@@ -213,10 +211,9 @@
                             <p><i class="fa-solid fa-snowflake"></i> <strong>Incluso:</strong> City Tour + Guia</p>
                         </div>
                         <!-- Botão CTA -->
-                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScZxqv6S-nd4bcj36VCKNR7czuLfARcZZuWnpbruQRUeiEY6A/viewform"
-                            target="_blank" class="btn-cta-card">
-                            RESERVAR AGORA
-                        </a>
+                        <button onclick="abrirModal('campos')" class="btn-cta-card">
+                            VER DETALHES
+                        </button>
                     </div>
                 </div>
 
@@ -351,6 +348,72 @@
 
     <!-- SCRIPT JS -->
     <script src="assets/js/script.js"></script>
+
+    <!-- === MODAL DE DETALHES DA VIAGEM (Pop-up) === -->
+    <div id="modal-viagem" class="modal-overlay">
+        <div class="modal-content">
+            <!-- Botão Fechar -->
+            <button class="modal-close" onclick="fecharModal()">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <!-- Cabeçalho do Modal -->
+            <div class="modal-header">
+                <h2 id="modal-titulo">Título da Viagem</h2>
+                <p id="modal-data" class="modal-date"><i class="fa-regular fa-calendar"></i> Data da Viagem</p>
+            </div>
+
+            <!-- Corpo do Modal -->
+            <div class="modal-body">
+
+                <!-- Lista de Inclusos & Preço -->
+                <div class="modal-info-grid">
+                    <!-- Inclusos -->
+                    <div class="modal-inclusos">
+                        <h3><i class="fa-solid fa-check-circle"></i> O que está incluso:</h3>
+                        <ul id="modal-lista-inclusos">
+                            <!-- Inserido via JS -->
+                        </ul>
+                    </div>
+
+                    <!-- Preço Destaque -->
+                    <div class="modal-price-box">
+                        <span class="price-label">Por pessoa</span>
+                        <div class="price-value">R$ <span id="modal-preco">0,00</span></div>
+                        <p id="modal-condicoes" class="price-obs">Condições especiais</p>
+                    </div>
+                </div>
+
+                <!-- Logística (Boxes Cinzas) -->
+                <div class="modal-logistics-grid">
+                    <!-- Pontos de Embarque -->
+                    <div class="logistics-box">
+                        <h4><i class="fa-solid fa-location-dot"></i> Embarque</h4>
+                        <ul id="modal-embarque">
+                            <!-- JS -->
+                        </ul>
+                    </div>
+                    <!-- Horários -->
+                    <div class="logistics-box">
+                        <h4><i class="fa-regular fa-clock"></i> Horários</h4>
+                        <div id="modal-horarios">
+                            <!-- JS -->
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Rodapé do Modal (CTA) -->
+            <div class="modal-footer">
+
+                <a href="#" id="modal-btn-reserva" target="_blank" class="btn-modal-cta">
+                    GARANTIR MINHA VAGA <i class="fa-solid fa-check"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
 </body>
 
 </html>

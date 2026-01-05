@@ -44,12 +44,14 @@ O design utiliza variáveis CSS (`:root`) para fácil manutenção:
 - [x] **Sobre Nós:** Apresentação das fundadoras Barbara e Veronica com foto personalizada.
 
 ### 3. Reservas e Produtos (NOVO)
-- [x] **Cards de Viagens:** Nova apresentação visual moderna para os produtos (substituindo o antigo Iframe).
+- [x] **Modal de Detalhes (SPA):** Visualização rápida de roteiros, preços e inclusos em um pop-up moderno, sem recarregar a página.
+- [x] **Cards de Viagens:** Design renovado com bordas sutis e botões interativos que abrem o modal.
 - [x] **Mini Carrossel:** Card de destaque interativo no grid de viagens, exibindo prévias de destinos.
-- [x] **Integração Google Forms:** Botão "Reservar Agora" nos cards leva diretamente ao formulário de pré-reserva.
+- [x] **Integração Google Forms:** Botão "Garantir Minha Vaga" no modal leva diretamente ao formulário de pré-reserva.
 - [x] **Imagens Reais:** Uso de imagens de alta qualidade (Paraty, Guaratuba) hospedadas localmente.
 
 ### 4. Engajamento e Conversão
+- [x] **Refinamentos Visuais:** Animação de letras nos botões, bordas corrigidas e modal compacto para melhor UX.
 - [x] **Galeria de Momentos:** Seção estilo mosaico (Grid Layout) com fotos de experiências reais e efeitos de hover.
 - [x] **Mascote WhatsApp:** Botão flutuante personalizado com a "Arara Guia" (140px) no canto inferior direito.
 - [x] **Seção Grupo VIP:** Faixa de destaque "Full Width" colada ao rodapé, com botão pulsante levando ao grupo do WhatsApp.
