@@ -772,3 +772,110 @@ ul {
   color: white;
   transform: scale(1.02);
 }
+
+/* === 7. GALERIA DE MOMENTOS (MOSAICO) === */
+.galeria-momentos {
+  padding: 80px 0;
+  background-color: #fff;
+  text-align: center;
+}
+
+.galeria-momentos .section-subtitle {
+  color: #777;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+  margin-top: -30px;
+  /* Aproxima do título */
+  font-family: var(--fonte-corpo);
+}
+
+.gallery-grid {
+  display: grid;
+  /* Grid Responsivo e Denso para encaixar peças */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-auto-rows: 250px;
+  /* Altura base de cada célula */
+  gap: 15px;
+  grid-auto-flow: dense;
+  /* O segredo do mosaico: preenche buracos */
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Tamanhos de Mosaico */
+.item-tall {
+  grid-row: span 2;
+  /* Ocupa 2 linhas de altura */
+}
+
+.item-wide {
+  grid-column: span 2;
+  /* Ocupa 2 colunas de largura */
+}
+
+/* Efeito Hover */
+.gallery-item:hover img {
+  transform: scale(1.1);
+  /* Zoom suave */
+}
+
+/* Overlay de Texto */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(160, 40, 54, 0.7);
+  /* Vinho translúcido */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover .overlay {
+  opacity: 1;
+}
+
+.overlay span {
+  color: white;
+  font-family: var(--fonte-titulo);
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transform: translateY(20px);
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover .overlay span {
+  transform: translateY(0);
+}
+
+/* Responsividade Mosaico */
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    /* Colunas menores no cel */
+    grid-auto-rows: 200px;
+  }
+
+  .item-wide {
+    grid-column: span 1;
+    /* Desativa largura dupla no mobile pra não quebrar */
+  }
+}
