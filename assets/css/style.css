@@ -225,10 +225,9 @@ ul {
 .footer-list-icons {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  /* Reduzido de 12px */
-  margin-bottom: 15px;
-  /* Reduzido de 25px */
+  gap: 15px;
+  /* Aumentado de 8px para 15px (mais separado) */
+  margin-bottom: 20px;
 }
 
 .footer-list-icons li {
@@ -295,10 +294,10 @@ ul {
   grid-column: span 2;
   /* Ocupa 2 espaços no grid pai */
   display: flex;
-  gap: 20px;
-  /* Reduzido de 40px */
-  /* Espaço entre Dados e Pagamento */
   justify-content: space-between;
+  /* ESSE COMANDO SEPARA OS DOIS BLOCOS AO MÁXIMO */
+  gap: 40px;
+  /* Espaço mínimo garantido entre eles */
 }
 
 .footer-dados-empresa,
