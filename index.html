@@ -37,7 +37,7 @@
         <div class="container nav-container">
             <!-- 1. Links de Navegação -->
             <nav class="nav-links">
-                <a href="#">Início</a>
+                <a href="#promocoes">Promoções</a>
                 <a href="#viagens">Viagens</a>
             </nav>
 
@@ -133,16 +133,52 @@
             </div>
         </section>
 
-        <!-- SEÇÃO 5: GRUPO VIP (CTA) -->
-        <section class="secao-vip">
-            <div class="container vip-content">
-                <i class="fa-solid fa-crown vip-icon"></i>
-                <h2>Faça Parte do Nosso Grupo VIP!</h2>
-                <p>Descontos especiais estão esperando por você! Participe do nosso grupo VIP e fique por dentro das
-                    melhores promoções e ofertas exclusivas!</p>
-                <a href="https://l1nk.dev/QXwN2" class="btn-vip" target="_blank">
-                    <i class="fa-solid fa-crown"></i> Entre agora no grupo!
-                </a>
+        <!-- SEÇÃO 5: GRUPO VIP + CARTÃO FIDELIDADE -->
+        <section class="secao-vip" id="promocoes">
+            <h2 class="section-title promo-title">Promoções B&V Turismo</h2>
+            <div class="container vip-fidelidade-grid">
+                <!-- Coluna Esquerda: VIP -->
+                <div class="vip-content">
+                    <i class="fa-solid fa-crown vip-icon"></i>
+                    <h2>Faça Parte do Nosso Grupo VIP!</h2>
+                    <p>Descontos especiais estão esperando por você! Participe do nosso grupo VIP e fique por dentro das
+                        melhores promoções e ofertas exclusivas!</p>
+                    <a href="https://l1nk.dev/QXwN2" class="btn-vip" target="_blank">
+                        <i class="fa-solid fa-crown"></i> Entre agora no grupo!
+                    </a>
+                </div>
+
+                <!-- Coluna Direita: Cartão Fidelidade -->
+                <div class="fidelidade-content">
+                    <div class="fidelidade-card-wrapper">
+                        <!-- Cartão Fidelidade Animado -->
+                        <div class="loyalty-card">
+                            <div class="card-header">
+                                <h3>CARTÃO FIDELIDADE</h3>
+                                <p>A CADA 9 VIAGENS, VOCÊ GANHA 1 BATE VOLTA!</p>
+                            </div>
+
+                            <div class="card-stamps">
+                                <div class="stamp"><i class="fa-solid fa-bus"></i></div>
+                                <div class="stamp"><i class="fa-solid fa-bus"></i></div>
+                                <div class="stamp"><i class="fa-solid fa-bus"></i></div>
+                                <div class="stamp"><i class="fa-solid fa-bus"></i></div>
+                                <div class="stamp"><i class="fa-solid fa-bus"></i></div>
+                                <div class="stamp"><i class="fa-solid fa-bus"></i></div>
+                                <div class="stamp"><i class="fa-solid fa-bus"></i></div>
+                                <div class="stamp"><i class="fa-solid fa-bus"></i></div>
+                                <div class="stamp"><i class="fa-solid fa-bus"></i></div>
+                            </div>
+                        </div>
+
+                        <!-- Badge "GRÁTIS" -->
+                        <div class="free-badge">
+                            <i class="fa-solid fa-gift"></i>
+                            <span>10ª VIAGEM<br>GRÁTIS!</span>
+                        </div>
+                    </div>
+
+                </div>
             </div>
         </section>
 
@@ -155,39 +191,18 @@
 
             <div class="cards-grid">
 
-                <!-- Card Guaratuba -->
+                <!-- Card PARATY -->
                 <div class="card-viagem">
                     <!-- Imagem -->
                     <div class="card-img">
-                        <img src="https://t4.ftcdn.net/jpg/02/73/38/07/360_F_273380767_mHBSYq8jKzICGIeK5lTW0o9me5KdqycT.jpg"
-                            alt="Centro Histórico de Paraty">
+                        <img src="assets/img/destinos/paraty-01.jpg" alt="Centro Histórico de Paraty">
                     </div>
                     <!-- Conteúdo -->
                     <div class="card-content">
-                        <h3>Bate e Volta - Guaratuba</h3>
+                        <h3>Paraty, RJ</h3>
                         <div class="card-details">
-                            <p><i class="fa-regular fa-calendar"></i> <strong>Data:</strong> Em breve</p>
-                            <p><i class="fa-solid fa-bus"></i> <strong>Incluso:</strong> Transporte + Guia</p>
-                        </div>
-                        <!-- Botão CTA -->
-                        <button onclick="abrirModal('guaratuba')" class="btn-cta-card">
-                            VER DETALHES
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Card Paraty (Novo) -->
-                <div class="card-viagem">
-                    <!-- Imagem -->
-                    <div class="card-img">
-                        <img src="assets/img/destinos/paraty-01.jpg" alt="Praia em Paraty">
-                    </div>
-                    <!-- Conteúdo -->
-                    <div class="card-content">
-                        <h3>Bate e Volta - Paraty</h3>
-                        <div class="card-details">
-                            <p><i class="fa-regular fa-calendar"></i> <strong>Data:</strong> Em breve</p>
-                            <p><i class="fa-solid fa-bus"></i> <strong>Incluso:</strong> Transporte + Guia</p>
+                            <p><i class="fa-regular fa-calendar"></i> <strong>Data:</strong> 21 de Fevereiro</p>
+                            <p><i class="fa-solid fa-ship"></i> <strong>Incluso:</strong> Passeio de Barco + Buffet</p>
                         </div>
                         <!-- Botão CTA -->
                         <button onclick="abrirModal('paraty')" class="btn-cta-card">
@@ -196,8 +211,51 @@
                     </div>
                 </div>
 
+                <!-- Card COPACABANA (Novo) -->
+                <div class="card-viagem">
+                    <!-- Imagem -->
+                    <div class="card-img">
+                        <img src="assets/img/destinos/copacabana.jpg" alt="Copacabana, RJ">
+                    </div>
+                    <!-- Conteúdo -->
+                    <div class="card-content">
+                        <h3>Copacabana, RJ</h3>
+                        <div class="card-details">
+                            <p><i class="fa-regular fa-calendar"></i> <strong>Data:</strong> 14 de Março</p>
+                            <p><i class="fa-solid fa-umbrella-beach"></i> <strong>Incluso:</strong> Transporte + Praia
+                            </p>
+                        </div>
+                        <!-- Botão CTA -->
+                        <button onclick="abrirModal('copacabana')" class="btn-cta-card">
+                            VER DETALHES
+                        </button>
+                    </div>
+                </div>
 
-                <!-- Card Campos do Jordão (Novo) -->
+
+                <!-- Card Festa da Uva & Vinho -->
+                <div class="card-viagem">
+                    <!-- Imagem -->
+                    <div class="card-img">
+                        <img src="assets/img/destinos/rotaDasUvas.jpg" alt="Festa da Uva & Vinho">
+                    </div>
+                    <!-- Conteúdo -->
+                    <div class="card-content">
+                        <h3>Festa da Uva & Vinho</h3>
+                        <div class="card-details">
+                            <p><i class="fa-regular fa-calendar"></i> <strong>Data:</strong> 07 de Fevereiro</p>
+                            <p><i class="fa-solid fa-wine-bottle"></i> <strong>Incluso:</strong> Vila do Vinho +
+                                Degustação</p>
+                        </div>
+                        <!-- Botão CTA -->
+                        <button onclick="abrirModal('festaUva')" class="btn-cta-card">
+                            VER DETALHES
+                        </button>
+                    </div>
+                </div>
+
+
+                <!-- Card Campos do Jordão (Multi-Data) -->
                 <div class="card-viagem">
                     <!-- Imagem -->
                     <div class="card-img">
@@ -205,9 +263,9 @@
                     </div>
                     <!-- Conteúdo -->
                     <div class="card-content">
-                        <h3> Bate e Volta - Campos do Jordão</h3>
+                        <h3>Campos do Jordão - SP</h3>
                         <div class="card-details">
-                            <p><i class="fa-regular fa-calendar"></i> <strong>Data:</strong> Em breve</p>
+                            <p><i class="fa-regular fa-calendar"></i> <strong>Datas:</strong> Junho e Julho</p>
                             <p><i class="fa-solid fa-snowflake"></i> <strong>Incluso:</strong> City Tour + Guia</p>
                         </div>
                         <!-- Botão CTA -->
@@ -399,6 +457,14 @@
                         <div id="modal-horarios">
                             <!-- JS -->
                         </div>
+                    </div>
+                </div>
+
+                <!-- Seletor de Data (Calendário) - Apenas para viagens com múltiplas datas -->
+                <div id="modal-date-selector" class="date-selector" style="display: none;">
+                    <h3><i class="fa-regular fa-calendar-days"></i> Escolha a data da viagem:</h3>
+                    <div id="date-options" class="date-options">
+                        <!-- Opções de data inseridas via JavaScript -->
                     </div>
                 </div>
 
