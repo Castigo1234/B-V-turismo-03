@@ -60,7 +60,7 @@ export default function Home() {
       <PromotionsSection />
 
       {/* Travel Cards */}
-      <section id="viagens" className="py-20 bg-gray-100">
+      <section id="viagens" className="pt-20 pb-0 bg-gray-100">
         <div className="container mx-auto px-5 max-w-[1200px]">
           <h2 className="font-playfair text-3xl md:text-4xl text-center text-vinho-escuro mb-12">
             Próximas Viagens
@@ -81,6 +81,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Smooth Transition Gradient */}
+      <div className="w-full h-24 bg-gradient-to-b from-gray-100 to-gray-50"></div>
 
       {/* Gallery */}
       <GallerySection />

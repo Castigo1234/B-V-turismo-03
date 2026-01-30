@@ -86,7 +86,7 @@ export default function TravelModal({ isOpen, onClose, travel }: TravelModalProp
                         </div>
 
                         {/* Preço */}
-                        <div className="bg-white p-6 rounded-xl border-2 border-[#FFD700] shadow-sm text-center flex flex-col justify-center">
+                        <div className="bg-white p-6 rounded-xl border-2 border-[#FFD700] shadow-sm text-center flex flex-col justify-center h-fit">
                             <p className="text-xs font-bold text-gray-500 mb-2 uppercase tracking-widest">POR PESSOA</p>
                             <div className="text-4xl font-bold text-[#380e12] mb-2">
                                 R$ {travel.price}

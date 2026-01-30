@@ -3,79 +3,68 @@ import { IdCard, CheckCircle, Laptop, CreditCard, Smartphone, Mail } from 'lucid
 
 export default function Footer() {
     return (
-        <footer className="bg-vinho-escuro text-white py-12">
+        <footer className="bg-vinho-escuro text-white py-6 border-t border-white/10">
             <div className="container mx-auto px-5 max-w-[1200px]">
-                <div className="grid md:grid-cols-3 gap-8">
-                    {/* Coluna 1: Dados + Pagamento */}
-                    <div className="space-y-6">
-                        {/* Dados da Empresa */}
+                <div className="grid md:grid-cols-3 gap-2 items-center">
+
+                    {/* Coluna 1: Dados (Alinhado à Esquerda) */}
+                    <div className="text-left space-y-2">
                         <div>
-                            <h3 className="font-playfair text-xl font-bold mb-4">Dados B&V Turismo</h3>
-                            <ul className="space-y-3">
-                                <li className="flex items-start">
-                                    <IdCard className="text-yellow-400 mr-3 w-5 h-5 flex-shrink-0" />
-                                    <span className="text-sm">
-                                        <strong>CNPJ:</strong> 59.703.809/0001-22
-                                    </span>
-                                </li>
-                                <li className="flex items-start">
-                                    <CheckCircle className="text-green-400 mr-3 w-5 h-5 flex-shrink-0" />
-                                    <span className="text-sm">
-                                        Credenciada pelo <strong>Ministério do Turismo</strong>
-                                    </span>
-                                </li>
-                                <li className="flex items-start">
-                                    <Laptop className="text-blue-400 mr-3 w-5 h-5 flex-shrink-0" />
-                                    <span className="text-sm">Agência 100% Digital</span>
-                                </li>
-                            </ul>
+                            <h3 className="font-playfair text-lg font-bold mb-1 text-creme">B&V Turismo</h3>
+                            <div className="text-[15px] text-gray-200 space-y-1">
+                                <p className="flex items-center gap-2">
+                                    <IdCard className="w-4 h-4 text-yellow-400" />
+                                    CNPJ: 59.703.809/0001-22
+                                </p>
+                                <p className="flex items-center gap-2">
+                                    <CheckCircle className="w-4 h-4 text-green-400" />
+                                    Cadastur Regularizado
+                                </p>
+                            </div>
                         </div>
 
-                        {/* Pagamento */}
                         <div>
-                            <h3 className="font-semibold mb-3">Formas de Pagamento</h3>
-                            <ul className="space-y-2">
-                                <li className="flex items-center text-sm">
-                                    <CreditCard className="text-green-400 mr-2 w-5 h-5" /> Pix
-                                </li>
-                                <li className="flex items-center text-sm">
-                                    <CreditCard className="text-yellow-400 mr-2 w-5 h-5" /> Cartão de Crédito em até 10x
-                                </li>
-                            </ul>
+                            <h4 className="text-xs font-bold uppercase tracking-wider text-white/50 mb-1">Pagamento</h4>
+                            <div className="flex gap-3 text-sm text-gray-300">
+                                <span className="flex items-center gap-1"><CreditCard className="w-4 h-4 text-green-400" /> Pix</span>
+                                <span className="flex items-center gap-1"><CreditCard className="w-4 h-4 text-yellow-400" /> Cartão até 10x</span>
+                            </div>
                         </div>
                     </div>
 
-                    {/* Coluna 2: Contato */}
-                    <div>
-                        <h3 className="font-playfair text-xl font-bold mb-4">Contato</h3>
-                        <ul className="space-y-3">
-                            <li className="flex items-start">
-                                <Smartphone className="text-green-400 mr-3 w-5 h-5 flex-shrink-0" />
-                                <span className="text-sm">+55 (19) 98766-2354</span>
-                            </li>
-                            <li className="flex items-start">
-                                <Mail className="text-yellow-400 mr-3 w-5 h-5 flex-shrink-0" />
-                                <span className="text-sm">contato@bvturismo.com.br</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    {/* Coluna 3: Certificação Cadastur */}
-                    <div className="flex items-center justify-center md:justify-end">
-                        <div className="relative w-32 h-32">
+                    {/* Coluna 2: Identidade Visual (Centralizado) */}
+                    <div className="flex flex-col items-center justify-center space-y-1">
+                        <div className="relative w-28 h-14 opacity-90 hover:opacity-100 transition-opacity">
                             <Image
                                 src="/assets/img/geral/cadastur.png"
-                                alt="Cadastur - Ministério do Turismo"
+                                alt="Cadastur"
                                 fill
                                 className="object-contain"
                             />
                         </div>
+                        <span className="text-xs uppercase tracking-widest text-white/40">Agência 100% Digital</span>
                     </div>
+
+                    {/* Coluna 3: Contato (Alinhado à Direita) */}
+                    <div className="text-left md:text-right space-y-2">
+                        <h3 className="font-playfair text-lg font-bold mb-1 text-creme">Fale Conosco</h3>
+                        <div className="flex flex-col md:items-end space-y-1">
+                            <a href="https://wa.me/5519987662354" target="_blank" className="flex items-center gap-2 group transition-all text-[15px] text-gray-200 hover:text-white">
+                                <Smartphone className="w-4 h-4 text-green-400 group-hover:scale-110 transition-transform" />
+                                +55 (19) 98766-2354
+                            </a>
+                            <a href="mailto:contato@bvturismo.com.br" className="flex items-center gap-2 group transition-all text-[15px] text-gray-200 hover:text-white">
+                                <Mail className="w-4 h-4 text-yellow-400 group-hover:scale-110 transition-transform" />
+                                contato@bvturismo.com.br
+                            </a>
+                        </div>
+                    </div>
+
                 </div>
 
-                {/* Copyright */}
-                <div className="border-t border-white/20 mt-8 pt-6 text-center text-sm text-white/70">
-                    <p>&copy; 2026 B&V Turismo. Todos os direitos reservados.</p>
+                {/* Copyright Compacto */}
+                <div className="mt-4 pt-4 border-t border-white/10 text-center">
+                    <p className="text-xs text-white/40">&copy; 2026 B&V Turismo. Todos os direitos reservados.</p>
                 </div>
             </div>
         </footer>

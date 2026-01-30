@@ -87,7 +87,7 @@ export const travels: Travel[] = [
         date: '07 de Fevereiro',
         price: '99,90',
         conditions: 'Crianças de colo até 5 anos não pagam',
-        image: '/assets/img/destinos/rotaDasUvas.jpg',
+        image: '/assets/img/destinos/festa-uva-oficial.jpg',
         included: [
             { icon: 'wine-bottle', text: 'Vila do Vinho' },
             { icon: 'cheese', text: 'Espaço Deguste Jundiaí' },
